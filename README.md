@@ -18,6 +18,11 @@ I'm Louis, a CS student from Northern Germany with an affinity for IoT, distribu
 - [H1ghBre4k3r/esp-homekit-rs](https://github.com/H1ghBre4k3r/esp-homekit-rs) -  (8 months ago)
 - [H1ghBre4k3r/notizia](https://github.com/H1ghBre4k3r/notizia) - Message passing in Rust. Or at least an idea about it. (10 months ago)
 
+#### 📜 My recent blog posts
+
+- [ORCA under noise: collision avoidance when you can&#39;t trust your sensors](https://lome.dev/blog/orca-under-noise/) (1 month ago)
+- [How this site is built](https://lome.dev/blog/building-lome-dev/) (1 month ago)
+
 #### 🌱 My latest projects
 
 - [H1ghBre4k3r/nome](https://github.com/H1ghBre4k3r/nome) - Named Arguments for your functions!
